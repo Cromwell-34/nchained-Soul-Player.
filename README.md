@@ -1,1 +1,1 @@
-Unchained Soul Player independent⁶
+Unchained Soul Player independente
